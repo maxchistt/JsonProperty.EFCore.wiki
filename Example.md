@@ -32,6 +32,7 @@ product.Amount = 7;
 
 //AddRange
 product.Parameters.AddRange(new Dictionary<string, object>() {
+    //You can add values ​​of different types if the base type is object 
     { "Volume", 5 }, { "Color", "Red" }
 });
 
@@ -64,7 +65,7 @@ public class Product
     public string? Name { get; set; }
     public decimal? Price { get; set; }
     public ushort? Amount { get; set; }
-    //Json container property
+    //Json container property. Same type as JsonDictionary<string,object>
     public JsonDictionary Parameters { get; set; } = new();
 }
 
