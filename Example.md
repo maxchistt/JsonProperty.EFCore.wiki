@@ -29,9 +29,13 @@ List<Product> products = new()
 var product = new Product() { Name = "Bag" };
 product.Price = 399.99m;
 product.Amount = 7;
+
+//AddRange
 product.Parameters.AddRange(new Dictionary<string, object>() {
     { "Volume", 5 }, { "Color", "Red" }
 });
+
+//Add
 product.Parameters.Add("Matherial", "Leather");
 
 //Edit
